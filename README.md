@@ -1,1 +1,2 @@
-### [googlegooglegoogle](https://google.com)
+### [Google](https://google.com)
+### [Link Opener](https://webcode.tools/html-generator/hyperlink)
